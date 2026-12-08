@@ -1,0 +1,4 @@
+﻿huan_luyen,kiem_thu,n_test,accuracy,f1_macro
+tuoitre + vnexpress,dantri,2095,0.9341288782816229,0.932793218532448
+dantri + vnexpress,tuoitre,334,0.9221556886227545,0.9218185799563253
+dantri + tuoitre,vnexpress,2256,0.9295212765957447,0.9303093849893397

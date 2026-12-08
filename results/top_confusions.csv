@@ -1,0 +1,16 @@
+﻿label,pred,so_bai
+Kinh tế,Công nghệ,10
+Công nghệ,Kinh tế,9
+Công nghệ,Giáo dục,4
+Kinh tế,Giải trí,4
+Giáo dục,Công nghệ,4
+Giải trí,Giáo dục,3
+Giải trí,Công nghệ,2
+Giáo dục,Giải trí,1
+Công nghệ,Thể thao,1
+Công nghệ,Giải trí,1
+Giải trí,Kinh tế,1
+Kinh tế,Thể thao,1
+Thể thao,Công nghệ,1
+Thể thao,Giáo dục,1
+Thể thao,Giải trí,1

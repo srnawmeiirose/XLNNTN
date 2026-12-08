@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+lxml
+pandas
+numpy
+scikit-learn
+underthesea
+matplotlib
+seaborn
+joblib
+streamlit
+tqdm
